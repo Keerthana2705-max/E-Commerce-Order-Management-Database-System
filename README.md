@@ -1171,6 +1171,106 @@ This assignment provides practical experience with SQL JOIN operations. `INNER J
 
 The project demonstrates how SQL JOINs can improve data retrieval and help businesses make informed decisions based on organized database information.
 
+# Week 9 – Sales and Customer Analytics System
+
+## Project Overview
+The Sales and Customer Analytics System is an SQL-based project developed using the existing E-Commerce Database. It analyses sales performance, customer purchasing behaviour, product performance and category-wise revenue using SQL aggregate functions and queries.
+
+## Database
+**Database Name:** `Ecommerce_Product_DB`
+
+**Tables Used:**
+- Customer
+- Product
+- Orders
+- Order_Details
+- Category
+
+## Technologies Used
+- MySQL
+- SQL
+- MySQL Workbench
+
+## Project Objectives
+1. Apply SQL aggregate functions such as COUNT(), SUM(), AVG(), MIN() and MAX().
+2. Calculate total sales revenue and average order value.
+3. Analyse customer purchase behaviour and spending.
+4. Identify top customers and frequent buyers.
+5. Find best-selling and least-selling products.
+6. Perform category-wise sales analysis.
+7. Generate business analytics reports.
+
+## Key SQL Concepts
+- Aggregate Functions
+- GROUP BY
+- HAVING
+- ORDER BY
+- LIMIT
+- JOIN
+- Subqueries
+- Common Table Expressions (CTEs)
+
+## Analysis Performed
+
+### 1. Sales Analysis
+- Total number of completed orders
+- Total sales revenue
+- Average order value
+- Highest and lowest order amounts
+- Period-wise sales analysis
+
+### 2. Customer Purchase Analysis
+- Customer-wise order count
+- Total customer spending
+- Average spending per customer
+- Top five customers
+- Frequent and high-value customers
+
+### 3. Product Performance Analysis
+- Highest-selling products
+- Revenue-generating products
+- Least-selling products
+- Products requiring promotional activities
+
+### 4. Category-wise Sales Analysis
+- Total revenue by category
+- Total units sold by category
+- Highest revenue-generating category
+- Average sales per category
+
+## Business Analytics Reports
+1. Sales Performance Report
+2. Customer Analytics Report
+3. Product Performance Report
+4. Category Analysis Report
+
+## Sample Query Results
+
+| Metric | Result |
+|---|---:|
+| Total Completed Orders | 2 |
+| Total Sales Revenue | 4,545 |
+| Average Order Value | 2,272.50 |
+| Lowest Order Amount | 2,050 |
+| Highest Order Amount | 2,495 |
+
+## Order Status Condition
+Only Delivered orders are considered completed purchases for actual sales revenue and purchase analysis. Cancelled, Pending and Shipped orders are excluded.
+
+## How to Execute
+1. Open MySQL Workbench.
+2. Select the `Ecommerce_Product_DB` database.
+3. Open the Week 9 SQL script.
+4. Execute the SQL queries.
+5. View the results in the Result Grid.
+6. Capture screenshots of the query outputs.
+
+## Expected Outcome
+This project provides useful insights into sales performance, customer purchasing patterns, product demand and category revenue. It demonstrates how SQL can be used to perform business analysis and support data-driven decision-making.
+
+## Conclusion
+The Week 9 Sales and Customer Analytics System demonstrates practical implementation of SQL aggregate functions, joins, grouping and filtering techniques to generate meaningful business reports from an E-Commerce database.
+
 ## Declaration
 
 This work has been prepared as part of the academic requirements for the Database Management Systems (DBMS) course. The analysis is based on the provided business scenario and follows the prescribed project guidelines using only the specified entities and attributes.
